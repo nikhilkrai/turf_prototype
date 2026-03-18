@@ -1,0 +1,920 @@
+<!DOCTYPE html><html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><title>Sunanda Turf Ultimate</title><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"primary":"#ccff00","background-light":"#f8f8f5","background-dark":"#1f230f","surface-dark":"#1f230f","border-dark":"#2f3617"},fontFamily:{"display":["Inter"]},borderRadius:{"DEFAULT":"0.5rem","lg":"1rem","xl":"1.5rem","full":"9999px"}}}}</script><style>/* ========= Sunanda Turf Ultimate – Shared Styles ========= */
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #1f230f;
+    min-height: max(884px, 100dvh);
+}
+
+/* Glass / Frosted panels */
+.glass-nav {
+    background: rgba(31, 35, 15, 0.7);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(204, 255, 0, 0.1);
+}
+.frosted-glass {
+    background: rgba(31, 35, 15, 0.8);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(204, 255, 0, 0.1);
+}
+
+/* Hide scrollbar but keep scroll */
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+/* Material Symbols default */
+.material-symbols-outlined {
+    font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+.font-variation-fill,
+.fill-primary {
+    font-variation-settings: 'FILL' 1;
+}
+
+/* Smooth page transitions */
+a, button { transition: all 0.2s ease; }
+
+/* Active nav highlight */
+.nav-active {
+    color: #ccff00 !important;
+}
+.page-section{display:none}.page-section.active{display:block}</style></head><body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-display"><div id="page-home" class="page-section active"><header id="main-header" class="fixed top-0 left-0 right-0 z-50 flex items-center justify-between px-6 py-4 bg-background-dark/80 backdrop-blur-md">
+    <a href="index.html" class="flex items-center gap-2">
+        <span class="material-symbols-outlined text-primary text-3xl">sports_soccer</span>
+        <h1 class="text-xl font-bold tracking-tight">SUNANDA <span class="text-primary text-sm uppercase tracking-widest block -mt-1">TURF ULTIMATE</span></h1>
+    </a>
+    <div class="flex items-center gap-4">
+        <button id="search-btn" class="bg-primary/10 hover:bg-primary/20 text-primary p-2 rounded-full">
+            <span class="material-symbols-outlined">search</span>
+        </button>
+        <a href="admin.html" class="bg-primary text-background-dark font-bold px-4 py-2 rounded-lg flex items-center gap-2 hover:brightness-110">
+            <span class="material-symbols-outlined text-sm">person</span>
+            Login
+        </a>
+    </div>
+</header><main class="pt-20 pb-32">
+    <!-- Hero Section -->
+    <section class="relative px-4 mb-12">
+        <div class="relative overflow-hidden rounded-xl min-h-[520px] flex flex-col items-center justify-center p-6 text-center bg-cover bg-center" style="background-image: linear-gradient(rgba(31, 35, 15, 0.6), rgba(31, 35, 15, 0.9)), url('https://lh3.googleusercontent.com/aida-public/AB6AXuDQS8za3CtW_qP6fw_zilFWDTjRtbhJXYqTkXeyiMlEHmAdU76vZioOgdL2PNMIi9WPhp3waPnZyzMGqjJYjxuyAyUexPZDUeJvknIaemZn3F5mJg9xpW3gPaKl5MCslj4v97IXXPyRg3Sc7DJOYcfRLJw1g3-AcV-xbF6lhewrv4Fz3liLHzG9E3Z5lnafeMxqd4h65TZ84mkE2k1BytFVJ82hmpvCRcIicLoySM95lYdKgY0M5L93n_vyICt36WvBBDM6h33hUsc8')">
+            <div class="max-w-3xl space-y-6">
+                <span class="inline-block bg-primary text-background-dark px-3 py-1 rounded-full text-xs font-black uppercase tracking-widest">Premium Facilities</span>
+                <h2 class="text-4xl md:text-6xl font-black leading-tight tracking-tight text-white">
+                    EXPERIENCE THE <span class="text-primary">ULTIMATE</span> GAME
+                </h2>
+                <p class="text-slate-200 text-lg md:text-xl max-w-2xl mx-auto">
+                    Professional grade turfs, world-class amenities, and instant booking for your favorite sport.
+                </p>
+                <div class="flex flex-wrap justify-center gap-4 pt-4">
+                    <a href="booking.html" class="bg-primary text-background-dark px-8 py-4 rounded-xl font-bold text-lg hover:scale-105 transition-transform inline-block">Book A Pitch</a>
+                    <a href="gallery.html" class="bg-white/10 backdrop-blur-md text-white px-8 py-4 rounded-xl font-bold text-lg border border-white/20 inline-block hover:bg-white/20">View Gallery</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Search Widget -->
+    <section id="quick-booking" class="max-w-5xl mx-auto px-4 -mt-20 relative z-10 mb-16">
+        <div class="bg-background-dark/95 border border-primary/20 p-6 rounded-2xl shadow-2xl">
+            <h3 class="text-primary font-bold mb-4 flex items-center gap-2">
+                <span class="material-symbols-outlined">event_available</span>
+                Quick Booking
+            </h3>
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-4">
+                <div class="space-y-1">
+                    <label class="text-xs text-slate-400 uppercase font-bold px-1">Sport</label>
+                    <div class="flex items-center bg-white/5 border border-white/10 rounded-lg p-3">
+                        <span class="material-symbols-outlined text-primary mr-2">sports_handball</span>
+                        <select id="sport-select" class="bg-transparent border-none p-0 text-white w-full focus:ring-0">
+                            <option>Football</option>
+                            <option>Cricket</option>
+                            <option>Badminton</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="space-y-1">
+                    <label class="text-xs text-slate-400 uppercase font-bold px-1">Date</label>
+                    <div class="flex items-center bg-white/5 border border-white/10 rounded-lg p-3">
+                        <span class="material-symbols-outlined text-primary mr-2">calendar_today</span>
+                        <input id="date-input" class="bg-transparent border-none p-0 text-white w-full focus:ring-0" type="date"/>
+                    </div>
+                </div>
+                <div class="space-y-1">
+                    <label class="text-xs text-slate-400 uppercase font-bold px-1">Time Slot</label>
+                    <div class="flex items-center bg-white/5 border border-white/10 rounded-lg p-3">
+                        <span class="material-symbols-outlined text-primary mr-2">schedule</span>
+                        <select id="time-select" class="bg-transparent border-none p-0 text-white w-full focus:ring-0">
+                            <option>Morning (6am - 12pm)</option>
+                            <option>Afternoon (12pm - 4pm)</option>
+                            <option>Evening (4pm - 10pm)</option>
+                            <option>Night (10pm - 2am)</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="flex items-end">
+                    <a href="booking.html" class="bg-primary text-background-dark font-black w-full h-[50px] rounded-lg flex items-center justify-center gap-2 hover:bg-primary/90 transition-colors">
+                        FIND SLOTS
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Bento Grid -->
+    <section id="features" class="max-w-7xl mx-auto px-6 mb-16">
+        <h2 class="text-3xl font-black mb-8 text-slate-100">The Ultimate Standard</h2>
+        <div class="grid grid-cols-1 md:grid-cols-6 md:grid-rows-2 gap-4 h-auto md:h-[600px]">
+            <!-- Live Availability -->
+            <div class="md:col-span-3 md:row-span-1 bg-white/5 border border-white/10 rounded-2xl p-8 flex flex-col justify-between group hover:border-primary/50 transition-all">
+                <div>
+                    <div class="bg-primary/20 w-12 h-12 rounded-xl flex items-center justify-center mb-6">
+                        <span class="material-symbols-outlined text-primary">sensors</span>
+                    </div>
+                    <h4 class="text-2xl font-bold text-white mb-2">Live Availability</h4>
+                    <p class="text-slate-400">Real-time status of all pitches. No more double bookings or waiting calls.</p>
+                </div>
+                <div class="mt-4 flex items-center gap-2">
+                    <span class="size-2 bg-primary rounded-full animate-pulse"></span>
+                    <span class="text-xs text-primary font-bold uppercase tracking-wider">4 Pitches Free Now</span>
+                </div>
+            </div>
+            <!-- Instant Payments -->
+            <div class="md:col-span-3 md:row-span-1 bg-white/5 border border-white/10 rounded-2xl p-8 flex flex-col justify-between group hover:border-primary/50 transition-all">
+                <div>
+                    <div class="bg-primary/20 w-12 h-12 rounded-xl flex items-center justify-center mb-6">
+                        <span class="material-symbols-outlined text-primary">account_balance_wallet</span>
+                    </div>
+                    <h4 class="text-2xl font-bold text-white mb-2">Instant Payments</h4>
+                    <p class="text-slate-400">Seamless UPI, Card, or Wallet integrations for lightning-fast checkouts.</p>
+                </div>
+                <div class="mt-4 flex gap-3 opacity-50 grayscale hover:grayscale-0 transition-all">
+                    <span class="material-symbols-outlined">payments</span>
+                    <span class="material-symbols-outlined">credit_card</span>
+                    <span class="material-symbols-outlined">contactless</span>
+                </div>
+            </div>
+            <!-- Premium Amenities -->
+            <div class="md:col-span-4 md:row-span-1 relative overflow-hidden rounded-2xl p-8 flex flex-col justify-end min-h-[240px]">
+                <div class="absolute inset-0 z-0">
+                    <img alt="Locker room" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCNN9BXr0f1tLbqWlN8J1T-PULY0rIaP9gnYCauq9Dg0D3NkVf0azt07nNoCziQb5gxQOehFNNP3Y3xoT2K2ovZKge0pWrz8c5oGCI7w1mPx_YRmWsu4D4hJD-mB4FWI4r5T7qbFG54kcWwJBH6eHkl041G8arSYSKUOEolr63mUR0bXibzwkc1S0TtV01vXljrh1wCaQ7WJ1gGD5x4JN8aAEOmF_p65S2apydDHjY4UnWAN3jvz3Nvbl9Cxzi8p_HTXDEAdSXY9ec5"/>
+                    <div class="absolute inset-0 bg-gradient-to-t from-background-dark via-background-dark/40 to-transparent"></div>
+                </div>
+                <div class="relative z-10">
+                    <h4 class="text-2xl font-bold text-white mb-2">Elite Amenities</h4>
+                    <p class="text-slate-200">AC Change rooms, Hot showers, High-intensity floodlights, and Player's Lounge.</p>
+                </div>
+            </div>
+            <!-- Member Perks -->
+            <div class="md:col-span-2 md:row-span-1 bg-primary text-background-dark rounded-2xl p-8 flex flex-col justify-between">
+                <div>
+                    <span class="material-symbols-outlined text-4xl mb-4">stars</span>
+                    <h4 class="text-2xl font-black mb-2">Pro Member Perks</h4>
+                    <p class="text-background-dark/70 font-medium">Get 20% off on all weekday bookings and early access to tournament registrations.</p>
+                </div>
+                <button class="bg-background-dark text-white font-bold py-2 px-4 rounded-lg w-fit text-sm hover:bg-background-dark/80">Join Club</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Widget -->
+    <section id="location" class="max-w-7xl mx-auto px-6 mb-16">
+        <div class="bg-white/5 border border-white/10 rounded-2xl overflow-hidden flex flex-col md:flex-row">
+            <div class="md:w-1/3 p-8">
+                <h3 class="text-2xl font-bold mb-4">Visit Our Arena</h3>
+                <p class="text-slate-400 mb-6">Located in the heart of the city, easily accessible from all major hubs.</p>
+                <div class="space-y-4">
+                    <div class="flex items-start gap-3">
+                        <span class="material-symbols-outlined text-primary">location_on</span>
+                        <p class="text-sm">Sector 45, Sunanda Plaza, Ground Level, Bengaluru</p>
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <span class="material-symbols-outlined text-primary">call</span>
+                        <p class="text-sm">+91 98765 43210</p>
+                    </div>
+                </div>
+            </div>
+            <div class="md:w-2/3 h-64 md:h-auto bg-slate-800 relative">
+                <img alt="Arena Map" class="w-full h-full object-cover opacity-60" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBx2vY7LAvAO_FC6NTjUvCm1acu7aJOZ575VcZZeparVyvBqFfCzVEAViBYzul-xQ4bWJG6jYqpeQCRvRte_3Ye309hhMfps79CBwZ3kZ_BRa-JCrIej_iU__qSwOZWqLamOVlxMeOOXzF5fWKxPGkada2szk4uxYtt91xov4P8Fxd8e92MiqlWLDjwuVrYQn5M4am3AA63p81SjY_L7KhQ7v16NmYhIT-LHE_KgyiUdS60g-ZmNzeLgtc43w_n649xDgC29jHqaG0n"/>
+                <div class="absolute inset-0 flex items-center justify-center">
+                    <button class="bg-primary text-background-dark font-bold px-6 py-3 rounded-full flex items-center gap-2 shadow-xl hover:scale-105 transition-transform">
+                        <span class="material-symbols-outlined">directions</span>
+                        Get Directions
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+</main><footer class="bg-background-dark border-t border-white/5 pt-12 pb-24 px-6 text-center">
+    <div class="max-w-7xl mx-auto">
+        <div class="flex flex-col items-center gap-4 mb-8">
+            <a href="index.html" class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-primary text-3xl">sports_soccer</span>
+                <h1 class="text-xl font-bold tracking-tight">SUNANDA TURF</h1>
+            </a>
+            <div class="flex gap-4">
+                <a class="text-slate-400 hover:text-primary" href="#"><span class="material-symbols-outlined">public</span></a>
+                <a class="text-slate-400 hover:text-primary" href="#"><span class="material-symbols-outlined">alternate_email</span></a>
+                <a class="text-slate-400 hover:text-primary" href="#"><span class="material-symbols-outlined">smart_display</span></a>
+            </div>
+        </div>
+        <p class="text-slate-500 text-sm">© 2024 Sunanda Turf Ultimate. All rights reserved. Professional Pitches, Professional Play.</p>
+    </div>
+</footer></div><div id="page-gallery" class="page-section"><header class="sticky top-0 z-40 bg-background-dark/80 backdrop-blur-md border-b border-white/10">
+    <div class="flex items-center p-4 justify-between max-w-5xl mx-auto w-full">
+        <div class="flex items-center gap-3">
+            <a href="index.html" class="flex size-10 items-center justify-center rounded-full bg-white/5 hover:bg-white/10 transition-colors">
+                <span class="material-symbols-outlined text-white">arrow_back</span>
+            </a>
+            <div>
+                <h1 class="text-white text-lg font-bold leading-tight tracking-tight">Gallery</h1>
+                <p class="text-slate-400 text-xs uppercase tracking-widest font-semibold">Sunanda Turf Ultimate</p>
+            </div>
+        </div>
+        <button class="flex size-10 items-center justify-center rounded-full bg-white/5 hover:bg-white/10 transition-colors">
+            <span class="material-symbols-outlined text-white">share</span>
+        </button>
+    </div>
+</header><main class="max-w-5xl mx-auto px-4 pt-6">
+    <!-- Hero Featured Image -->
+    <section class="mb-8">
+        <div class="relative group overflow-hidden rounded-xl bg-slate-800 aspect-[16/10] md:aspect-[21/9]">
+            <div class="absolute inset-0 bg-cover bg-center" style="background-image: linear-gradient(to top, rgba(31, 35, 15, 0.9) 0%, rgba(31, 35, 15, 0) 50%), url('https://lh3.googleusercontent.com/aida-public/AB6AXuAa0HdGbqcSW6xz6N0Hi40wfrB6Q2ObF5bfo1al-9GKG7JGIac-tWCzAE6sRrOnHvBUP9JLKFeVpDJVCptgyWuT7bDbknvkbKY7_v2V_TPtcUImw7qoIN_mA6otr4Zp0ymKXgmabkqPPWL2tHPA56r1D5seNxPXhOopuaJ_QYVBnGwDsGIXtMbinQKGRY7JbfbxEjcsCaAIuTkS3cQgmY7av_l5WxgQz_Dkx3m9V1Z6Ve_XtKM_C560KQiK44vBzGvId4xQulmdgL9y');">
+            </div>
+            <div class="absolute bottom-0 left-0 p-6 w-full flex flex-col md:flex-row md:items-end justify-between gap-4">
+                <div>
+                    <span class="inline-block px-3 py-1 rounded-full bg-primary/20 text-primary text-xs font-bold mb-2 backdrop-blur-md border border-primary/30">FEATURED</span>
+                    <h2 class="text-white text-3xl font-extrabold leading-tight">The Main Arena</h2>
+                    <p class="text-slate-300 text-sm max-w-md">Experience our FIFA-standard turf with advanced drainage and professional stadium lighting.</p>
+                </div>
+                <button class="flex items-center justify-center gap-2 bg-primary text-background-dark px-6 py-3 rounded-xl font-bold hover:scale-105 transition-transform">
+                    <span class="material-symbols-outlined">360</span>
+                    <span>360° Virtual Tour</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <div id="gallery-categories" class="flex gap-3 overflow-x-auto pb-6 no-scrollbar">
+        <button class="gallery-cat-btn whitespace-nowrap px-6 py-2 rounded-full bg-primary text-background-dark font-bold text-sm" data-category="all">All Photos</button>
+        <button class="gallery-cat-btn whitespace-nowrap px-6 py-2 rounded-full bg-white/5 text-slate-300 font-bold text-sm hover:bg-white/10 border border-white/10 transition-colors" data-category="turf">The Turf</button>
+        <button class="gallery-cat-btn whitespace-nowrap px-6 py-2 rounded-full bg-white/5 text-slate-300 font-bold text-sm hover:bg-white/10 border border-white/10 transition-colors" data-category="lockers">Locker Rooms</button>
+        <button class="gallery-cat-btn whitespace-nowrap px-6 py-2 rounded-full bg-white/5 text-slate-300 font-bold text-sm hover:bg-white/10 border border-white/10 transition-colors" data-category="cafe">Sky Cafe</button>
+        <button class="gallery-cat-btn whitespace-nowrap px-6 py-2 rounded-full bg-white/5 text-slate-300 font-bold text-sm hover:bg-white/10 border border-white/10 transition-colors" data-category="amenities">Amenities</button>
+    </div>
+
+    <!-- Masonry-style Grid -->
+    <div id="gallery-grid" class="columns-1 sm:columns-2 lg:columns-3 gap-4 space-y-4">
+        <!-- Item 1 -->
+        <div class="gallery-item relative overflow-hidden rounded-xl bg-slate-800 group" data-category="lockers">
+            <img alt="Locker room" class="w-full object-cover group-hover:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCMnxdyW7SgUYQvb3dxiD38BnwNoVxPK4jTGCdnWclk_7LgwYmrW7CAAwMYJl9vQ6m8hE3WXjngHDOMpivDg3ddIIpEPViEBNYmk86ZFgKfUKhjPYK8t5FJU67YbnkTj1MXUPV98ub6iVMtU8X8DCEojmNGbpfKaSucITH2ijQogpbmukVthRpLaOy7v78SWkPDqnRY0jRmuYlK-RsJDJUN83pQ0S6VvALqAVEquXOu9eGApJdepyxfJua7pBGEbNOHN8pqBRipKV4S"/>
+            <div class="absolute inset-0 bg-gradient-to-t from-background-dark/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity p-4 flex flex-col justify-end">
+                <p class="text-white font-bold">Premium Lockers</p>
+                <p class="text-slate-300 text-xs">Secure storage and showers</p>
+            </div>
+        </div>
+        <!-- Item 2 -->
+        <div class="gallery-item relative overflow-hidden rounded-xl bg-slate-800 group aspect-square" data-category="cafe">
+            <img alt="Sky Cafe" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDXgKpoX-c2fM1S5MPiAt0nKsUe7gF1p_7Ull3SIiVy789NogIbSk_n6xeAKcprkYjnxKuimyAtWNImb7A-n-S4fPuuMFh4iOl6KSmyg8_lwpx0R3oMTkaLz5NCGKUEp-33zNGbXWQlM4cfIorC742UPD9Eai16yNgaw-_SZHWVWBTipKTBkwbfJqGZazSTv0EMTx672hG65DEEtX1e5XeKfZrOJf01cSUsIHm-PuOcQf5ViOeZGlx6wMH5ukvAcJQnrZi70I5opJa5"/>
+            <div class="absolute inset-0 bg-gradient-to-t from-background-dark/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity p-4 flex flex-col justify-end">
+                <p class="text-white font-bold">Sky Cafe</p>
+                <p class="text-slate-300 text-xs">Refreshments with a view</p>
+            </div>
+        </div>
+        <!-- Item 3 -->
+        <div class="gallery-item relative overflow-hidden rounded-xl bg-slate-800 group" data-category="turf">
+            <img alt="Turf detail" class="w-full object-cover group-hover:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA0MnbtI11KQdM8E5so4e8OHTPBGyeTrUvJlYAtodUQXHf_N19oNtatBylLd-zT_4Y316JEK6tBewW4UwyV7_IU32dxpQcIvMvn40l2q_c9KOs_zopqyKhSi7ZuhqOG_F-ORq4fSW23SzSVQuyUoAOEbfrjZvgTua_cm-kM19t32HFcJxOeHKzkW-ls3T8utuwUh1myVDJtuuqi4vwFSUVQrYTcHhHTJ1RuqX4XS2IZRBMXUZZaMVxArTPtqif6nVbMe2GEI9bOhNEX"/>
+            <div class="absolute inset-0 bg-gradient-to-t from-background-dark/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity p-4 flex flex-col justify-end">
+                <p class="text-white font-bold">Turf Texture</p>
+                <p class="text-slate-300 text-xs">FIFA certified monofilament fiber</p>
+            </div>
+        </div>
+        <!-- Item 4 -->
+        <div class="gallery-item relative overflow-hidden rounded-xl bg-slate-800 group" data-category="turf">
+            <img alt="Action shot" class="w-full object-cover group-hover:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA0wuR3sx1uSUTNLCgr5uOILFK-2whjEnRcUTS20lb6SY3ujlWIy1hOXHiJCgd5N-Ohg8kHKcF3gdrhUiMbMoNbSNcsali7rg0LRgjmkqkg_RCv4PHa5o7y1tGi8Vvy4FioDdwL4t30VHIeisvlmylrcwb3QFFqR1O5ygBNBPv4G7HlXKFnssQWfcKnV_KYag5xjNU-XUyvCxTRuQ5nfKALn9NMqNHeG0kxYpBHpG22XKA6ILTljyW4UvsT0REhdv4hN-DQwaXWqwrd"/>
+            <div class="absolute inset-0 bg-gradient-to-t from-background-dark/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity p-4 flex flex-col justify-end">
+                <p class="text-white font-bold">Training Camps</p>
+                <p class="text-slate-300 text-xs">Professional coaching sessions</p>
+            </div>
+        </div>
+        <!-- Item 5 -->
+        <div class="gallery-item relative overflow-hidden rounded-xl bg-slate-800 group" data-category="cafe">
+            <img alt="Cafe menu" class="w-full object-cover group-hover:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDSXeT21OWIf2Hd6FnE3AFrkegYB0AI6qZrNBrq1ngwQo40BuO0QuT4a1kh0S785yYxxW20VjqF6m7OPZRsq-g7hqr0rSyAJ4S8cPMBGp6MFaszbdigiuYuuMs7PZh71x77i0Xb0UbhlixeGsjZY7DVrerbgtmuRYET-nUHTizi249-oaxzUqJvKar3PPZ9Ql7Te3jeEJm3sL1007J57riNtqzmJ-_j0H1Pe_EhYR7afPBH-oTu4lsz0jEtuKYBgrxmJkV-zl-RLzQx"/>
+            <div class="absolute inset-0 bg-gradient-to-t from-background-dark/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity p-4 flex flex-col justify-end">
+                <p class="text-white font-bold">Healthy Menu</p>
+                <p class="text-slate-300 text-xs">Fuel for champions</p>
+            </div>
+        </div>
+        <!-- Item 6 -->
+        <div class="gallery-item relative overflow-hidden rounded-xl bg-slate-800 group aspect-[4/5]" data-category="amenities">
+            <img alt="Night lighting" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDa8LOKwS_-iMXEueWJfwNHdAYpSNTUn0T6g8OPAhMCLjh4bezgfSyHgFJPAb93-HxSd-1lYyPwzjxnfxIp3aAqarWf6pz36LPmxH-kCV16pIZshTyfp95PUw4hWNk6EpqWACJ99vrSC2gdiYJjvflK830-ikHa0sXwvHssIiGNnUjBxoI0RAwfsWzUUfG6iAuFoSjcByNllIvx7ksh0fbpxrY0Y_awbtDJ6NAjOF_8_2nKw2Vaa5q_i9OsYoL5SGOrgpKE4JOA0-K5"/>
+            <div class="absolute inset-0 bg-gradient-to-t from-background-dark/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity p-4 flex flex-col justify-end">
+                <p class="text-white font-bold">Night Sessions</p>
+                <p class="text-slate-300 text-xs">Open until midnight</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Load More Section -->
+    <div class="flex flex-col items-center py-12 gap-4">
+        <p class="text-slate-500 text-sm italic">Showing 1-6 of 48 photos</p>
+        <button class="px-8 py-3 rounded-xl border border-white/10 bg-white/5 hover:bg-white/10 text-white font-bold transition-all">
+            Load More Content
+        </button>
+    </div>
+</main></div><div id="page-booking" class="page-section"><header class="sticky top-0 z-40 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-slate-200 dark:border-white/5">
+    <div class="flex items-center justify-between p-4 max-w-2xl mx-auto">
+        <a href="index.html" class="flex items-center justify-center p-2 rounded-full hover:bg-slate-100 dark:hover:bg-white/10">
+            <span class="material-symbols-outlined">arrow_back</span>
+        </a>
+        <div class="text-center">
+            <h1 class="text-lg font-bold tracking-tight">Sunanda Turf Ultimate</h1>
+            <p class="text-xs text-slate-500 dark:text-primary/70 font-medium uppercase tracking-widest">Premium Football Arena</p>
+        </div>
+        <a href="facility.html" class="flex items-center justify-center p-2 rounded-full hover:bg-slate-100 dark:hover:bg-white/10">
+            <span class="material-symbols-outlined">info</span>
+        </a>
+    </div>
+</header><main class="max-w-2xl mx-auto px-4 pt-6">
+    <!-- Banner -->
+    <div class="relative w-full h-48 rounded-xl overflow-hidden mb-8 border border-white/5 shadow-2xl">
+        <img alt="Sunanda Turf" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDiYRmIpcrQEFb7HVbdSx83gJFr9ysvLqoUiMA9NBag5_unQSkIJNIbIAEWWvw9UFx56XsOKsvmBKSHfdaHXQWMaHFSEYlTc8Y5rU7dMboRiG1zdwPET9RxA4c5UVeP8Sk0ux7H6r7wABTUC0H8jgtoq-U2q8ewgTcvDCR4eWamq3WmvbyMD2jxwCj61ggc3_xSgNUoQcDPyqO338G4kfro_2O1-4YjDXw1c5TgOFcWMCx5uxVfyUAaSOClx4tpE_Mz7RjrqztyaJ-s"/>
+        <div class="absolute inset-0 bg-gradient-to-t from-background-dark via-transparent to-transparent opacity-80"></div>
+        <div class="absolute bottom-4 left-4">
+            <span class="bg-primary text-black text-[10px] font-bold px-2 py-1 rounded-full uppercase tracking-wider mb-2 inline-block">Pro Level</span>
+            <h3 class="text-xl font-bold">Main Arena A</h3>
+        </div>
+    </div>
+
+    <!-- Date Picker Section -->
+    <section class="mb-8">
+        <div class="flex items-center justify-between mb-4">
+            <h2 class="text-lg font-semibold">Select Date</h2>
+            <span id="booking-month" class="text-xs text-slate-500 dark:text-slate-400">March 2026</span>
+        </div>
+        <div id="date-picker" class="flex gap-3 overflow-x-auto no-scrollbar pb-2">
+            <!-- Dates will be populated by JS -->
+        </div>
+    </section>
+
+    <!-- Slots Grid -->
+    <section class="mb-8">
+        <div class="flex items-center justify-between mb-4">
+            <h2 class="text-lg font-semibold">Morning &amp; Afternoon Slots</h2>
+            <div class="flex gap-4 items-center">
+                <div class="flex items-center gap-1.5">
+                    <span class="size-2 rounded-full bg-primary"></span>
+                    <span class="text-[10px] text-slate-400 uppercase font-medium">Free</span>
+                </div>
+                <div class="flex items-center gap-1.5">
+                    <span class="size-2 rounded-full bg-slate-700"></span>
+                    <span class="text-[10px] text-slate-400 uppercase font-medium">Booked</span>
+                </div>
+            </div>
+        </div>
+        <div id="slots-grid" class="grid grid-cols-2 gap-3">
+            <!-- Booked Slot -->
+            <div class="slot-card flex flex-col p-4 rounded-xl bg-slate-200/50 dark:bg-white/5 border border-transparent opacity-40 cursor-not-allowed" data-status="booked">
+                <span class="text-sm font-semibold mb-1">06:00 - 07:00 AM</span>
+                <span class="text-xs text-slate-500">Reserved</span>
+            </div>
+            <!-- Available Slots -->
+            <div class="slot-card flex flex-col p-4 rounded-xl bg-slate-100 dark:bg-white/5 border border-slate-200 dark:border-white/5 hover:border-primary/50 transition-colors cursor-pointer" data-status="available" data-time="07:00 AM" data-price="&#8377;800">
+                <span class="text-sm font-semibold mb-1">07:00 - 08:00 AM</span>
+                <span class="text-xs text-slate-500 dark:text-slate-400">&#8377;800</span>
+            </div>
+            <div class="slot-card flex flex-col p-4 rounded-xl bg-slate-100 dark:bg-white/5 border border-slate-200 dark:border-white/5 hover:border-primary/50 transition-colors cursor-pointer" data-status="available" data-time="08:00 AM" data-price="&#8377;800">
+                <span class="text-sm font-semibold mb-1">08:00 - 09:00 AM</span>
+                <span class="text-xs text-slate-500 dark:text-slate-400">&#8377;800</span>
+            </div>
+            <div class="slot-card flex flex-col p-4 rounded-xl bg-slate-100 dark:bg-white/5 border border-slate-200 dark:border-white/5 hover:border-primary/50 transition-colors cursor-pointer" data-status="available" data-time="09:00 AM" data-price="&#8377;700">
+                <span class="text-sm font-semibold mb-1">09:00 - 10:00 AM</span>
+                <span class="text-xs text-slate-500 dark:text-slate-400">&#8377;700</span>
+            </div>
+            <div class="slot-card flex flex-col p-4 rounded-xl bg-slate-100 dark:bg-white/5 border border-slate-200 dark:border-white/5 hover:border-primary/50 transition-colors cursor-pointer" data-status="available" data-time="10:00 AM" data-price="&#8377;700">
+                <span class="text-sm font-semibold mb-1">10:00 - 11:00 AM</span>
+                <span class="text-xs text-slate-500 dark:text-slate-400">&#8377;700</span>
+            </div>
+            <!-- Booked Slot -->
+            <div class="slot-card flex flex-col p-4 rounded-xl bg-slate-200/50 dark:bg-white/5 border border-transparent opacity-40 cursor-not-allowed" data-status="booked">
+                <span class="text-sm font-semibold mb-1">11:00 - 12:00 PM</span>
+                <span class="text-xs text-slate-500">Reserved</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Payment Summary Drawer -->
+    <div id="booking-summary" class="fixed bottom-24 left-1/2 -translate-x-1/2 w-full max-w-2xl px-4 z-30 hidden">
+        <div class="rounded-xl p-5 border border-white/10 shadow-2xl bg-[#2a2f15] relative overflow-hidden">
+            <div class="absolute top-0 left-0 w-1 h-full bg-primary"></div>
+            <div class="flex items-center justify-between mb-1">
+                <p class="text-xs text-primary font-bold uppercase tracking-widest">Booking Summary</p>
+                <span id="summary-count" class="text-xs text-slate-400">1 Slot Selected</span>
+            </div>
+            <div class="flex items-center justify-between">
+                <div>
+                    <p id="summary-date" class="text-lg font-bold">Select a slot</p>
+                    <p id="summary-detail" class="text-xs text-slate-400">Main Arena A &bull; 1 Hour</p>
+                </div>
+                <div class="text-right">
+                    <p id="summary-price" class="text-2xl font-bold text-primary">&#8377;0</p>
+                    <p class="text-[10px] text-slate-400">Inc. taxes &amp; fees</p>
+                </div>
+            </div>
+            <button id="pay-now-btn" class="w-full mt-4 bg-primary text-background-dark font-bold py-3 rounded-lg flex items-center justify-center gap-2 hover:brightness-110 active:scale-[0.98] transition-all">
+                <span>Pay Now</span>
+                <span class="material-symbols-outlined text-sm">arrow_forward</span>
+            </button>
+        </div>
+    </div>
+</main></div><div id="page-facility" class="page-section"><header class="sticky top-0 z-50 flex items-center justify-between p-4 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-slate-200 dark:border-primary/10">
+    <a href="index.html" class="flex items-center justify-center size-10 rounded-full hover:bg-primary/10 transition-colors">
+        <span class="material-symbols-outlined">arrow_back</span>
+    </a>
+    <h1 class="text-lg font-bold tracking-tight">Facility Details</h1>
+    <button class="flex items-center justify-center size-10 rounded-full hover:bg-primary/10 transition-colors">
+        <span class="material-symbols-outlined">share</span>
+    </button>
+</header><main class="max-w-2xl mx-auto pb-32">
+    <!-- Hero Section -->
+    <div class="px-4 py-6">
+        <div class="relative w-full aspect-[16/10] rounded-xl overflow-hidden shadow-2xl">
+            <div class="absolute inset-0 bg-cover bg-center" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDVSR-d7XAGc5GvKyTi-yb8W1pfRS-tp1OGz35jo7LKW8XuZ9In1Da9LsNbiRn2hi5hidRhyfNKU8cJI9w-1hFte3HnnT_LZZW5E7LBpgO9QyTnzKnoio5zT1PQjxj8HS18ChyeH7eG5uMlNuTPjmIflzwdsGfyVGkvBFJN617QwoQdwRwhkyZMjXVnLjymXDQm-LOjo9Qo-TZLnL0zaGatPieVdfDmkfYJvTpUyMJ91OPB4itEPTVImntAs0139-CnT8jy_69gnjvY')">
+            </div>
+            <div class="absolute inset-0 bg-gradient-to-t from-background-dark via-transparent to-transparent opacity-60"></div>
+            <div class="absolute bottom-4 left-4 right-4 flex justify-between items-end">
+                <div class="bg-primary px-3 py-1 rounded-full text-background-dark text-xs font-bold uppercase tracking-wider">
+                    Premium Arena
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Title & Storytelling -->
+    <div class="px-6 flex flex-col items-center text-center gap-4">
+        <div class="flex flex-col items-center">
+            <div class="size-20 rounded-full border-4 border-primary/20 p-1 mb-4 shadow-xl">
+                <div class="w-full h-full rounded-full bg-cover bg-center" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCaHQZ_emG64MnTUkC9XBXg03eJzmQD3TJFnu12m2YfU01zWIsHvTq6Ukm58pINOUWi2y5Ig5bnQSHMTeknrdXhK1XOmUSJPn_3tS0cN5ovvPBQ08nVO_Div09rhkg3PFzts60EWdA5t1UvubBAjRpdJ2zZCssGg1BLhoc_NCDRmw4KGU4WUyB4_AbsQlhKUwGPbrmcrYiJVHLWJWi6-6na0B2fYLFOJbhrN1OhPC8VWbzgcmESIyBSol0NPMZKwbKY1A2AyD9vxyn2')"></div>
+            </div>
+            <h2 class="text-3xl font-extrabold text-slate-900 dark:text-white">Sunanda Turf Ultimate</h2>
+            <p class="text-primary font-medium mt-1">Pune's Premier Multi-Sport Destination</p>
+        </div>
+        <div class="flex items-center gap-6 mt-2">
+            <div class="flex flex-col items-center">
+                <span class="text-lg font-bold">4.9</span>
+                <span class="text-[10px] uppercase text-slate-500 dark:text-primary/60 font-bold tracking-widest">Stars</span>
+            </div>
+            <div class="w-px h-8 bg-slate-200 dark:bg-primary/20"></div>
+            <div class="flex flex-col items-center">
+                <span class="text-lg font-bold">24/7</span>
+                <span class="text-[10px] uppercase text-slate-500 dark:text-primary/60 font-bold tracking-widest">Open</span>
+            </div>
+            <div class="w-px h-8 bg-slate-200 dark:bg-primary/20"></div>
+            <div class="flex flex-col items-center">
+                <span class="text-lg font-bold">FIFA</span>
+                <span class="text-[10px] uppercase text-slate-500 dark:text-primary/60 font-bold tracking-widest">Quality</span>
+            </div>
+        </div>
+        <p class="mt-4 text-slate-600 dark:text-slate-400 leading-relaxed max-w-md">
+            Experience the pinnacle of urban sports. Sunanda Turf Ultimate offers world-class synthetic grass, pro-grade lighting, and an atmosphere designed for the true athlete in you.
+        </p>
+    </div>
+
+    <!-- Facility Amenities -->
+    <div class="mt-10 px-6">
+        <h3 class="text-sm font-bold uppercase tracking-[0.2em] text-slate-400 dark:text-primary/40 mb-6 text-center">Facility Amenities</h3>
+        <div class="grid grid-cols-3 gap-4">
+            <div class="flex flex-col items-center p-4 rounded-xl bg-slate-100 dark:bg-primary/5 border border-transparent dark:hover:border-primary/20 transition-all group">
+                <div class="size-12 rounded-full flex items-center justify-center bg-white dark:bg-background-dark mb-3 shadow-sm group-hover:scale-110 transition-transform">
+                    <span class="material-symbols-outlined text-primary text-2xl">block</span>
+                </div>
+                <span class="text-xs font-bold text-center">No Spikes Allowed</span>
+            </div>
+            <div class="flex flex-col items-center p-4 rounded-xl bg-slate-100 dark:bg-primary/5 border border-transparent dark:hover:border-primary/20 transition-all group">
+                <div class="size-12 rounded-full flex items-center justify-center bg-white dark:bg-background-dark mb-3 shadow-sm group-hover:scale-110 transition-transform">
+                    <span class="material-symbols-outlined text-primary text-2xl">water_drop</span>
+                </div>
+                <span class="text-xs font-bold text-center">Pure Water Available</span>
+            </div>
+            <div class="flex flex-col items-center p-4 rounded-xl bg-slate-100 dark:bg-primary/5 border border-transparent dark:hover:border-primary/20 transition-all group">
+                <div class="size-12 rounded-full flex items-center justify-center bg-white dark:bg-background-dark mb-3 shadow-sm group-hover:scale-110 transition-transform">
+                    <span class="material-symbols-outlined text-primary text-2xl">lightbulb</span>
+                </div>
+                <span class="text-xs font-bold text-center">Floodlights Included</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Secondary Info -->
+    <div class="mt-10 px-6 space-y-4">
+        <div class="p-5 rounded-xl bg-slate-100 dark:bg-white/5 border border-slate-200 dark:border-primary/5 flex items-center justify-between">
+            <div class="flex items-center gap-4">
+                <div class="size-10 rounded-lg bg-primary/20 flex items-center justify-center">
+                    <span class="material-symbols-outlined text-primary">location_on</span>
+                </div>
+                <div>
+                    <p class="text-sm font-bold">Kothrud, Pune</p>
+                    <p class="text-xs text-slate-500">2.4 miles from current location</p>
+                </div>
+            </div>
+            <button class="text-primary font-bold text-xs uppercase tracking-widest">Map</button>
+        </div>
+        <div class="p-5 rounded-xl bg-slate-100 dark:bg-white/5 border border-slate-200 dark:border-primary/5 flex items-center justify-between">
+            <div class="flex items-center gap-4">
+                <div class="size-10 rounded-lg bg-primary/20 flex items-center justify-center">
+                    <span class="material-symbols-outlined text-primary">groups</span>
+                </div>
+                <div>
+                    <p class="text-sm font-bold">Capacity</p>
+                    <p class="text-xs text-slate-500">Up to 14 players (7v7)</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Map -->
+    <div class="mt-8 px-6">
+        <div class="w-full h-40 rounded-xl overflow-hidden relative grayscale dark:invert-[0.1] contrast-[1.1]">
+            <div class="absolute inset-0 bg-cover bg-center" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCg-f-v8uxoNX0p-Ehv_tCBli7oMXu-mlNbb6UaolQ28Q1AHLgFbDdqmX4wdNd3lzQFBPij_Uvhb0TR-AZm-OH_UhVfxzEGiV7_5f7-PmnC5xAtbNIQU8Z5MIWg677iNZaUsLeGBQQeTyID4xuHhf4n21KllE5JKvPwJS37Fmh6tZjzcR6EMg4tr3FfnUAR5O6cFZuEQEAdbG1UkczQBw_EGgWn7iUARaPXJQg2M2gtDRD-bkmeUrB5oWXbO04dOjlNCpllgbhAP1nV')"></div>
+            <div class="absolute inset-0 flex items-center justify-center">
+                <div class="relative flex items-center justify-center">
+                    <div class="absolute size-12 bg-primary/30 rounded-full animate-ping"></div>
+                    <div class="size-4 bg-primary rounded-full border-2 border-background-dark z-10"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</main></div><div id="page-admin" class="page-section"><header class="sticky top-0 z-50 flex items-center bg-background-light dark:bg-background-dark border-b border-slate-200 dark:border-border-dark p-4 justify-between">
+    <div class="flex items-center gap-3">
+        <a href="index.html" class="bg-primary/20 p-2 rounded-lg hover:bg-primary/30 transition-colors">
+            <span class="material-symbols-outlined text-primary">sports_soccer</span>
+        </a>
+        <h1 class="text-xl font-bold tracking-tight">Sunanda Turf Admin</h1>
+    </div>
+    <div class="flex items-center gap-4">
+        <button class="relative p-2 text-slate-500 hover:text-primary transition-colors">
+            <span class="material-symbols-outlined">notifications</span>
+            <span class="absolute top-2 right-2 flex h-2 w-2 rounded-full bg-primary"></span>
+        </button>
+        <div class="h-10 w-10 rounded-full bg-surface-dark border border-border-dark flex items-center justify-center overflow-hidden">
+            <img class="w-full h-full object-cover" alt="Admin profile" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQ4YlzGNIi5pL_X6R8KWCwWdp5eIcv0X8hHuzHrU8ZoBg7JMmD5UdDJPkw-i21red915G6r2Kq57x4YEGWpqaxQVoW29CTgi7CdeWKCQX1ZUU6bPc484raLeS_P6NSDJN0DxdEt_zp6pnGhucDVCYh3_DGnlQoYmS5HGPenY1YqOVariXlYo_eVqjHhZ5zpcCe7-pABZkSy4HxIDLLpzDb4xIkiSPF_J9bpSFa4BaioyJtPt4fro8H6i0gdDOeYbk_VXffMRbBpKoO"/>
+        </div>
+    </div>
+</header><main class="flex-1 overflow-y-auto pb-24">
+    <!-- Stats Overview -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-4 p-4">
+        <div class="flex flex-col gap-2 rounded-xl p-6 bg-white dark:bg-surface-dark border border-slate-200 dark:border-border-dark">
+            <div class="flex justify-between items-start">
+                <p class="text-slate-500 dark:text-slate-400 text-sm font-medium">Total Revenue</p>
+                <span class="material-symbols-outlined text-primary">payments</span>
+            </div>
+            <p class="text-2xl font-bold leading-tight">&#8377;4,25,000</p>
+            <div class="flex items-center gap-1 text-emerald-500 text-sm font-medium">
+                <span class="material-symbols-outlined text-sm">trending_up</span>
+                <span>+12.5%</span>
+            </div>
+        </div>
+        <div class="flex flex-col gap-2 rounded-xl p-6 bg-white dark:bg-surface-dark border border-slate-200 dark:border-border-dark">
+            <div class="flex justify-between items-start">
+                <p class="text-slate-500 dark:text-slate-400 text-sm font-medium">Active Bookings</p>
+                <span class="material-symbols-outlined text-primary">calendar_month</span>
+            </div>
+            <p class="text-2xl font-bold leading-tight">124</p>
+            <div class="flex items-center gap-1 text-emerald-500 text-sm font-medium">
+                <span class="material-symbols-outlined text-sm">trending_up</span>
+                <span>+5.2%</span>
+            </div>
+        </div>
+        <div class="flex flex-col gap-2 rounded-xl p-6 bg-white dark:bg-surface-dark border border-slate-200 dark:border-border-dark">
+            <div class="flex justify-between items-start">
+                <p class="text-slate-500 dark:text-slate-400 text-sm font-medium">Peak Utilization</p>
+                <span class="material-symbols-outlined text-primary">analytics</span>
+            </div>
+            <p class="text-2xl font-bold leading-tight">88%</p>
+            <div class="flex items-center gap-1 text-rose-500 text-sm font-medium">
+                <span class="material-symbols-outlined text-sm">trending_down</span>
+                <span>-1.2%</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Chart Section -->
+    <div class="px-4 py-2">
+        <div class="bg-white dark:bg-surface-dark border border-slate-200 dark:border-border-dark rounded-xl p-6">
+            <div class="flex flex-wrap items-end justify-between gap-4 mb-6">
+                <div>
+                    <h2 class="text-lg font-bold">Revenue Overview</h2>
+                    <div class="flex items-center gap-2 mt-1">
+                        <span class="text-2xl font-bold text-primary">&#8377;85,400</span>
+                        <span class="text-slate-500 dark:text-slate-400 text-sm">Last 7 Days</span>
+                    </div>
+                </div>
+                <div id="chart-toggle" class="flex gap-2">
+                    <button class="chart-period-btn px-3 py-1 text-xs font-medium rounded-full bg-primary text-background-dark" data-period="weekly">Weekly</button>
+                    <button class="chart-period-btn px-3 py-1 text-xs font-medium rounded-full bg-slate-100 dark:bg-border-dark text-slate-600 dark:text-slate-300" data-period="monthly">Monthly</button>
+                </div>
+            </div>
+            <div class="w-full h-48 relative mt-4">
+                <svg fill="none" height="148" preserveAspectRatio="none" viewBox="-3 0 478 150" width="100%" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M0 109C18.1538 109 18.1538 21 36.3077 21C54.4615 21 54.4615 41 72.6154 41C90.7692 41 90.7692 93 108.923 93C127.077 93 127.077 33 145.231 33C163.385 33 163.385 101 181.538 101C199.692 101 199.692 61 217.846 61C236 61 236 45 254.154 45C272.308 45 272.308 121 290.462 121C308.615 121 308.615 149 326.769 149C344.923 149 344.923 1 363.077 1C381.231 1 381.231 81 399.385 81C417.538 81 417.538 129 435.692 129C453.846 129 453.846 25 472 25V149H326.769H0V109Z" fill="url(#chartGradient)"></path>
+                    <path d="M0 109C18.1538 109 18.1538 21 36.3077 21C54.4615 21 54.4615 41 72.6154 41C90.7692 41 90.7692 93 108.923 93C127.077 93 127.077 33 145.231 33C163.385 33 163.385 101 181.538 101C199.692 101 199.692 61 217.846 61C236 61 236 45 254.154 45C272.308 45 272.308 121 290.462 121C308.615 121 308.615 149 326.769 149C344.923 149 344.923 1 363.077 1C381.231 1 381.231 81 399.385 81C417.538 81 417.538 129 435.692 129C453.846 129 453.846 25 472 25" stroke="#ccff00" stroke-linecap="round" stroke-width="3"></path>
+                    <defs>
+                        <linearGradient id="chartGradient" x1="0" x2="0" y1="0" y2="1">
+                            <stop offset="0%" stop-color="#ccff00" stop-opacity="0.3"></stop>
+                            <stop offset="100%" stop-color="#ccff00" stop-opacity="0"></stop>
+                        </linearGradient>
+                    </defs>
+                </svg>
+                <div class="flex justify-between mt-4 px-2">
+                    <span class="text-[10px] font-bold text-slate-500 uppercase tracking-widest">Mon</span>
+                    <span class="text-[10px] font-bold text-slate-500 uppercase tracking-widest">Tue</span>
+                    <span class="text-[10px] font-bold text-slate-500 uppercase tracking-widest">Wed</span>
+                    <span class="text-[10px] font-bold text-slate-500 uppercase tracking-widest">Thu</span>
+                    <span class="text-[10px] font-bold text-slate-500 uppercase tracking-widest">Fri</span>
+                    <span class="text-[10px] font-bold text-slate-500 uppercase tracking-widest">Sat</span>
+                    <span class="text-[10px] font-bold text-slate-500 uppercase tracking-widest">Sun</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Booking Table -->
+    <div class="px-4 pt-6 pb-4">
+        <div class="flex items-center justify-between mb-4">
+            <h2 class="text-xl font-bold">Recent Bookings</h2>
+            <button class="text-primary text-sm font-semibold flex items-center gap-1">
+                View All <span class="material-symbols-outlined text-sm">arrow_forward</span>
+            </button>
+        </div>
+        <div class="overflow-x-auto bg-white dark:bg-surface-dark border border-slate-200 dark:border-border-dark rounded-xl">
+            <table class="w-full text-left border-collapse">
+                <thead>
+                    <tr class="border-b border-slate-200 dark:border-border-dark">
+                        <th class="p-4 text-xs font-bold uppercase tracking-wider text-slate-500">Customer</th>
+                        <th class="p-4 text-xs font-bold uppercase tracking-wider text-slate-500">Time Slot</th>
+                        <th class="p-4 text-xs font-bold uppercase tracking-wider text-slate-500">Status</th>
+                        <th class="p-4 text-xs font-bold uppercase tracking-wider text-slate-500 text-right">Actions</th>
+                    </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-200 dark:divide-border-dark">
+                    <tr class="hover:bg-slate-50 dark:hover:bg-primary/5 transition-colors">
+                        <td class="p-4">
+                            <div class="flex items-center gap-3">
+                                <div class="w-8 h-8 rounded-full bg-primary/20 flex items-center justify-center text-primary font-bold text-xs">RJ</div>
+                                <div>
+                                    <p class="font-medium text-sm">Rahul Jaiswal</p>
+                                    <p class="text-xs text-slate-500">Turf A &bull; 5-a-side</p>
+                                </div>
+                            </div>
+                        </td>
+                        <td class="p-4">
+                            <p class="text-sm">Today, 18:00</p>
+                            <p class="text-xs text-slate-500">90 mins</p>
+                        </td>
+                        <td class="p-4">
+                            <span class="inline-flex items-center px-2 py-1 rounded-full text-[10px] font-bold uppercase tracking-wide bg-amber-500/10 text-amber-500 border border-amber-500/20">Pending</span>
+                        </td>
+                        <td class="p-4 text-right">
+                            <div class="flex justify-end gap-2">
+                                <button class="admin-action-btn w-8 h-8 rounded-lg bg-primary/10 text-primary hover:bg-primary hover:text-background-dark transition-all flex items-center justify-center" data-action="approve">
+                                    <span class="material-symbols-outlined text-sm">check</span>
+                                </button>
+                                <button class="admin-action-btn w-8 h-8 rounded-lg bg-rose-500/10 text-rose-500 hover:bg-rose-500 hover:text-white transition-all flex items-center justify-center" data-action="reject">
+                                    <span class="material-symbols-outlined text-sm">close</span>
+                                </button>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr class="hover:bg-slate-50 dark:hover:bg-primary/5 transition-colors">
+                        <td class="p-4">
+                            <div class="flex items-center gap-3">
+                                <div class="w-8 h-8 rounded-full bg-primary/20 flex items-center justify-center text-primary font-bold text-xs">SK</div>
+                                <div>
+                                    <p class="font-medium text-sm">Sohan Kapoor</p>
+                                    <p class="text-xs text-slate-500">Turf B &bull; 7-a-side</p>
+                                </div>
+                            </div>
+                        </td>
+                        <td class="p-4">
+                            <p class="text-sm">Today, 20:30</p>
+                            <p class="text-xs text-slate-500">60 mins</p>
+                        </td>
+                        <td class="p-4">
+                            <span class="inline-flex items-center px-2 py-1 rounded-full text-[10px] font-bold uppercase tracking-wide bg-emerald-500/10 text-emerald-500 border border-emerald-500/20">Approved</span>
+                        </td>
+                        <td class="p-4 text-right">
+                            <button class="w-8 h-8 rounded-lg text-slate-400 hover:text-primary transition-all flex items-center justify-center ml-auto">
+                                <span class="material-symbols-outlined text-sm">more_vert</span>
+                            </button>
+                        </td>
+                    </tr>
+                    <tr class="hover:bg-slate-50 dark:hover:bg-primary/5 transition-colors">
+                        <td class="p-4">
+                            <div class="flex items-center gap-3">
+                                <div class="w-8 h-8 rounded-full bg-primary/20 flex items-center justify-center text-primary font-bold text-xs">AM</div>
+                                <div>
+                                    <p class="font-medium text-sm">Anjali Mehta</p>
+                                    <p class="text-xs text-slate-500">Turf A &bull; 5-a-side</p>
+                                </div>
+                            </div>
+                        </td>
+                        <td class="p-4">
+                            <p class="text-sm">Tomorrow, 07:00</p>
+                            <p class="text-xs text-slate-500">120 mins</p>
+                        </td>
+                        <td class="p-4">
+                            <span class="inline-flex items-center px-2 py-1 rounded-full text-[10px] font-bold uppercase tracking-wide bg-amber-500/10 text-amber-500 border border-amber-500/20">Pending</span>
+                        </td>
+                        <td class="p-4 text-right">
+                            <div class="flex justify-end gap-2">
+                                <button class="admin-action-btn w-8 h-8 rounded-lg bg-primary/10 text-primary hover:bg-primary hover:text-background-dark transition-all flex items-center justify-center" data-action="approve">
+                                    <span class="material-symbols-outlined text-sm">check</span>
+                                </button>
+                                <button class="admin-action-btn w-8 h-8 rounded-lg bg-rose-500/10 text-rose-500 hover:bg-rose-500 hover:text-white transition-all flex items-center justify-center" data-action="reject">
+                                    <span class="material-symbols-outlined text-sm">close</span>
+                                </button>
+                            </div>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</main><nav class="fixed bottom-0 left-0 right-0 z-50 bg-background-light dark:bg-surface-dark border-t border-slate-200 dark:border-border-dark px-4 pb-6 pt-2 flex justify-around">
+    <a class="flex flex-col items-center gap-1 group" href="admin.html">
+        <span class="material-symbols-outlined text-primary fill-primary">dashboard</span>
+        <span class="text-[10px] font-bold uppercase tracking-widest text-primary">Dashboard</span>
+    </a>
+    <a class="flex flex-col items-center gap-1 group text-slate-400 hover:text-primary transition-colors" href="booking.html">
+        <span class="material-symbols-outlined">event_available</span>
+        <span class="text-[10px] font-bold uppercase tracking-widest">Bookings</span>
+    </a>
+    <a class="flex flex-col items-center gap-1 group text-slate-400 hover:text-primary transition-colors" href="facility.html">
+        <span class="material-symbols-outlined">inventory_2</span>
+        <span class="text-[10px] font-bold uppercase tracking-widest">Inventory</span>
+    </a>
+    <a class="flex flex-col items-center gap-1 group text-slate-400 hover:text-primary transition-colors" href="index.html">
+        <span class="material-symbols-outlined">settings</span>
+        <span class="text-[10px] font-bold uppercase tracking-widest">Settings</span>
+    </a>
+</nav></div><nav id="universal-nav" class="fixed bottom-8 left-1/2 -translate-x-1/2 z-50"><div class="glass-nav px-6 py-3 rounded-full flex items-center gap-8 shadow-2xl border border-white/10"><a class="nav-link flex flex-col items-center gap-1 text-primary" href="#" data-page="home"><span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1">home</span><span class="text-[10px] font-bold uppercase tracking-widest">Home</span></a><a class="nav-link flex flex-col items-center gap-1 text-slate-400 hover:text-primary transition-colors" href="#" data-page="booking"><span class="material-symbols-outlined">calendar_month</span><span class="text-[10px] font-bold uppercase tracking-widest">Bookings</span></a><a class="nav-link flex flex-col items-center gap-1 text-slate-400 hover:text-primary transition-colors" href="#" data-page="facility"><span class="material-symbols-outlined">stadium</span><span class="text-[10px] font-bold uppercase tracking-widest">Pitches</span></a><a class="nav-link flex flex-col items-center gap-1 text-slate-400 hover:text-primary transition-colors" href="#" data-page="gallery"><span class="material-symbols-outlined">gallery_thumbnail</span><span class="text-[10px] font-bold uppercase tracking-widest">Gallery</span></a><a class="nav-link flex flex-col items-center gap-1 text-slate-400 hover:text-primary transition-colors" href="#" data-page="admin"><span class="material-symbols-outlined">settings</span><span class="text-[10px] font-bold uppercase tracking-widest">Account</span></a></div></nav><script>function showPage(p){document.querySelectorAll(".page-section").forEach(s=>s.classList.remove("active"));var t=document.getElementById("page-"+p);if(t)t.classList.add("active");document.querySelectorAll("#universal-nav .nav-link").forEach(l=>{l.className=l.dataset.page===p?"nav-link flex flex-col items-center gap-1 text-primary":"nav-link flex flex-col items-center gap-1 text-slate-400 hover:text-primary transition-colors"});var an=document.querySelector("#page-admin>nav"),un=document.getElementById("universal-nav");if(p==="admin"){if(un)un.style.display="none";if(an)an.style.display=""}else{if(un)un.style.display="";if(an)an.style.display="none"}window.scrollTo(0,0)}document.querySelectorAll(".nav-link").forEach(l=>{l.addEventListener("click",function(e){e.preventDefault();showPage(this.dataset.page)})});document.addEventListener("click",function(e){var a=e.target.closest("a[href]");if(!a)return;var h=a.getAttribute("href");var m={"index.html":"home","gallery.html":"gallery","booking.html":"booking","facility.html":"facility","admin.html":"admin"};if(m[h]){e.preventDefault();showPage(m[h])}});document.addEventListener("DOMContentLoaded",function(){var an=document.querySelector("#page-admin>nav");if(an)an.style.display="none"});
+
+document.addEventListener('DOMContentLoaded', () => {
+
+    const datePicker = document.getElementById('date-picker');
+    if (datePicker) {
+        const today = new Date();
+        const days = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+        const months = ['January', 'February', 'March', 'April', 'May', 'June',
+                        'July', 'August', 'September', 'October', 'November', 'December'];
+
+        const monthLabel = document.getElementById('booking-month');
+        if (monthLabel) {
+            monthLabel.textContent = `${months[today.getMonth()]} ${today.getFullYear()}`;
+        }
+
+        for (let i = 0; i < 7; i++) {
+            const d = new Date(today);
+            d.setDate(today.getDate() + i);
+            const btn = document.createElement('button');
+            const isSelected = i === 0;
+            btn.className = `flex flex-col items-center justify-center min-w-[70px] h-20 rounded-xl shrink-0 transition-all ${
+                isSelected
+                    ? 'bg-primary text-background-dark shadow-lg shadow-primary/20'
+                    : 'bg-slate-100 dark:bg-white/5 border border-transparent dark:hover:border-primary/30'
+            }`;
+            btn.innerHTML = `
+                <span class="text-xs font-bold uppercase ${isSelected ? 'opacity-70' : 'text-slate-500'}">${days[d.getDay()]}</span>
+                <span class="text-2xl font-bold">${d.getDate()}</span>
+            `;
+            btn.addEventListener('click', () => {
+                datePicker.querySelectorAll('button').forEach(b => {
+                    b.className = 'flex flex-col items-center justify-center min-w-[70px] h-20 rounded-xl bg-slate-100 dark:bg-white/5 border border-transparent dark:hover:border-primary/30 shrink-0 transition-all';
+                    b.querySelector('span:first-child').className = 'text-xs font-bold uppercase text-slate-500';
+                });
+                btn.className = 'flex flex-col items-center justify-center min-w-[70px] h-20 rounded-xl bg-primary text-background-dark shadow-lg shadow-primary/20 shrink-0 transition-all';
+                btn.querySelector('span:first-child').className = 'text-xs font-bold uppercase opacity-70';
+            });
+            datePicker.appendChild(btn);
+        }
+    }
+
+    const slotsGrid = document.getElementById('slots-grid');
+    const bookingSummary = document.getElementById('booking-summary');
+
+    if (slotsGrid) {
+        const availableSlots = slotsGrid.querySelectorAll('.slot-card[data-status="available"]');
+        let selectedSlot = null;
+
+        availableSlots.forEach(slot => {
+            slot.addEventListener('click', () => {
+                if (selectedSlot) {
+                    selectedSlot.className = 'slot-card flex flex-col p-4 rounded-xl bg-slate-100 dark:bg-white/5 border border-slate-200 dark:border-white/5 hover:border-primary/50 transition-colors cursor-pointer';
+                    const checkIcon = selectedSlot.querySelector('.check-icon');
+                    if (checkIcon) checkIcon.remove();
+                }
+
+                selectedSlot = slot;
+                slot.className = 'slot-card flex flex-col p-4 rounded-xl bg-primary/10 border-2 border-primary shadow-[0_0_15px_rgba(204,255,0,0.3)] relative group cursor-pointer';
+                slot.querySelector('span:first-child').className = 'text-sm font-bold text-primary mb-1';
+                slot.querySelector('span:last-child').className = 'text-xs text-primary/80';
+
+                const check = document.createElement('span');
+                check.className = 'check-icon material-symbols-outlined absolute top-2 right-2 text-primary text-sm';
+                check.textContent = 'check_circle';
+                slot.appendChild(check);
+
+                if (bookingSummary) {
+                    bookingSummary.classList.remove('hidden');
+                    const time = slot.getAttribute('data-time');
+                    const price = slot.getAttribute('data-price');
+                    document.getElementById('summary-date').textContent = time || 'Selected';
+                    document.getElementById('summary-price').textContent = price || '&#8377;0';
+                }
+            });
+        });
+    }
+
+    const categoryBtns = document.querySelectorAll('.gallery-cat-btn');
+    const galleryItems = document.querySelectorAll('.gallery-item');
+
+    if (categoryBtns.length > 0) {
+        categoryBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                categoryBtns.forEach(b => {
+                    b.className = 'gallery-cat-btn whitespace-nowrap px-6 py-2 rounded-full bg-white/5 text-slate-300 font-bold text-sm hover:bg-white/10 border border-white/10 transition-colors';
+                });
+                btn.className = 'gallery-cat-btn whitespace-nowrap px-6 py-2 rounded-full bg-primary text-background-dark font-bold text-sm';
+
+                const cat = btn.getAttribute('data-category');
+                galleryItems.forEach(item => {
+                    if (cat === 'all' || item.getAttribute('data-category') === cat) {
+                        item.style.display = '';
+                    } else {
+                        item.style.display = 'none';
+                    }
+                });
+            });
+        });
+    }
+
+    const adminBtns = document.querySelectorAll('.admin-action-btn');
+    adminBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+            const row = btn.closest('tr');
+            const statusCell = row.querySelector('td:nth-child(3) span');
+            const action = btn.getAttribute('data-action');
+
+            if (action === 'approve') {
+                statusCell.className = 'inline-flex items-center px-2 py-1 rounded-full text-[10px] font-bold uppercase tracking-wide bg-emerald-500/10 text-emerald-500 border border-emerald-500/20';
+                statusCell.textContent = 'Approved';
+                const actionsCell = row.querySelector('td:last-child');
+                actionsCell.innerHTML = `
+                    <button class="w-8 h-8 rounded-lg text-slate-400 hover:text-primary transition-all flex items-center justify-center ml-auto">
+                        <span class="material-symbols-outlined text-sm">more_vert</span>
+                    </button>
+                `;
+            } else if (action === 'reject') {
+                statusCell.className = 'inline-flex items-center px-2 py-1 rounded-full text-[10px] font-bold uppercase tracking-wide bg-rose-500/10 text-rose-500 border border-rose-500/20';
+                statusCell.textContent = 'Rejected';
+                const actionsCell = row.querySelector('td:last-child');
+                actionsCell.innerHTML = `
+                    <button class="w-8 h-8 rounded-lg text-slate-400 hover:text-primary transition-all flex items-center justify-center ml-auto">
+                        <span class="material-symbols-outlined text-sm">more_vert</span>
+                    </button>
+                `;
+            }
+        });
+    });
+
+    const chartToggle = document.getElementById('chart-toggle');
+    if (chartToggle) {
+        const periodBtns = chartToggle.querySelectorAll('.chart-period-btn');
+        periodBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                periodBtns.forEach(b => {
+                    b.className = 'chart-period-btn px-3 py-1 text-xs font-medium rounded-full bg-slate-100 dark:bg-border-dark text-slate-600 dark:text-slate-300';
+                });
+                btn.className = 'chart-period-btn px-3 py-1 text-xs font-medium rounded-full bg-primary text-background-dark';
+            });
+        });
+    }
+
+    const dateInput = document.getElementById('date-input');
+    if (dateInput) {
+        const today = new Date();
+        const yyyy = today.getFullYear();
+        const mm = String(today.getMonth() + 1).padStart(2, '0');
+        const dd = String(today.getDate()).padStart(2, '0');
+        dateInput.value = `${yyyy}-${mm}-${dd}`;
+    }
+
+    const payBtn = document.getElementById('pay-now-btn');
+    if (payBtn) {
+        payBtn.addEventListener('click', () => {
+            alert('🎉 Booking confirmed! (This is a prototype demo)');
+        });
+    }
+});
+</script></body></html>
